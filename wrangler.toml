@@ -8,7 +8,7 @@ APP_NAME = "Robox Cloud"
 [[d1_databases]]
 binding = "DB"
 database_name = "robox-db"
-database_id = "SEU_DATABASE_ID_AQUI"
+database_id = "9a856c86-0188-402f-b87e-5cc0f7a8ef70"
 
 [[durable_objects.bindings]]
 name = "ROBOX_ROOM"
