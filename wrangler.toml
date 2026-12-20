@@ -1,0 +1,22 @@
+name = "roboxserver"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[vars]
+APP_NAME = "Robox Cloud"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "robox-db"
+database_id = "9a856c86-0188-402f-b87e-5cc0f7a8ef70"
+
+[[durable_objects.bindings]]
+name = "ROBOX_ROOM"
+class_name = "RoboxRoom"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["RoboxRoom"]
+
+[ai]
+binding = "AI"
