@@ -1,4 +1,4 @@
-name = "roboxserver"
+name = "roboxcloud"
 main = "src/index.js"
 compatibility_date = "2024-12-01"
 
@@ -8,7 +8,7 @@ APP_NAME = "Robox Cloud"
 [[d1_databases]]
 binding = "DB"
 database_name = "robox-db"
-database_id = "9a856c86-0188-402f-b87e-5cc0f7a8ef70"
+database_id = "SEU_DATABASE_ID_AQUI"
 
 [[durable_objects.bindings]]
 name = "ROBOX_ROOM"
@@ -16,7 +16,7 @@ class_name = "RoboxRoom"
 
 [[migrations]]
 tag = "v1"
-new_classes = ["RoboxRoom"]
+new_sqlite_classes = ["RoboxRoom"]
 
 [ai]
 binding = "AI"
